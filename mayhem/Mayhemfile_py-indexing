@@ -1,0 +1,9 @@
+project: savantenvs/mlx
+target: py-indexing
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/py-indexing/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_py_indexing
+    libfuzzer: true
+    timeout: 10

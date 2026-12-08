@@ -1,0 +1,9 @@
+project: savantenvs/mlx
+target: import-function
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/import-function/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_import_function
+    libfuzzer: true
+    timeout: 10

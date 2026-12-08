@@ -1,0 +1,9 @@
+project: savantenvs/mlx
+target: einsum
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/einsum/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_einsum
+    libfuzzer: true
+    timeout: 10
